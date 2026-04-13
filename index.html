@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════ SEO META TAGS ═══════════════ -->
+  <title>Forno de Pedra – Pizzaria Artesanal | As Melhores Pizzas da Cidade</title>
+  <meta name="description"
+    content="Forno de Pedra – Pizzas artesanais assadas em forno de pedra tradicional. Ingredientes frescos, massa lenta e sabores autênticos. Reserve a sua mesa hoje." />
+  <meta name="keywords"
+    content="pizzaria, forno de pedra, pizza artesanal, pizza Lisboa, pizza italiana, pizza massa lenta, restaurante pizza" />
+  <meta name="author" content="Forno de Pedra" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.fornodepedra.pt/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.fornodepedra.pt/" />
+  <meta property="og:title" content="Forno de Pedra – Pizzaria Artesanal" />
+  <meta property="og:description"
+    content="Pizzas artesanais assadas em forno de pedra tradicional. Ingredientes frescos e sabores autênticos." />
+  <meta property="og:image" content="assets/img/foto_partilha.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Forno de Pedra – Pizzaria Artesanal" />
+  <meta name="twitter:description" content="Pizzas artesanais assadas em forno de pedra tradicional." />
+  <meta name="twitter:image" content="assets/img/foto_partilha.png" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Forno de Pedra",
+    "description": "Pizzaria artesanal com forno de pedra tradicional.",
+    "url": "https://www.fornodepedra.pt",
+    "telephone": "+351-912-345-678",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua das Oliveiras, 42",
+      "addressLocality": "Lisboa",
+      "postalCode": "1200-123",
+      "addressCountry": "PT"
+    },
+    "openingHours": ["Tu-Fr 12:00-15:00", "Tu-Su 19:00-23:00"],
+    "servesCuisine": "Italian",
+    "priceRange": "€€"
+  }
+  </script>
+
+  <!-- ═══════════════ TAILWIND CSS ═══════════════ -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fff8f0',
+              100: '#ffecd6',
+              200: '#ffd5a8',
+              300: '#ffb870',
+              400: '#ff8f30',
+              500: '#ff6b00',
+              600: '#e85a00',
+              700: '#c04600',
+              800: '#9a3900',
+              900: '#7a2e00',
+            },
+            stone: {
+              950: '#0d0b09',
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'serif'],
+            body: ['"Inter"', 'sans-serif'],
+          },
+          animation: {
+            'float': 'float 3s ease-in-out infinite',
+            'fade-in-up': 'fadeInUp 0.7s ease forwards',
+            'shimmer': 'shimmer 2s linear infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            },
+            fadeInUp: {
+              from: { opacity: '0', transform: 'translateY(30px)' },
+              to: { opacity: '1', transform: 'translateY(0)' },
+            },
+            shimmer: {
+              '0%': { backgroundPosition: '-200% 0' },
+              '100%': { backgroundPosition: '200% 0' },
+            },
+          },
+          backgroundImage: {
+            'hero-gradient': 'linear-gradient(135deg, rgba(13,11,9,0.95) 0%, rgba(13,11,9,0.70) 60%, rgba(122,46,0,0.40) 100%)',
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- ═══════════════ GOOGLE FONTS ═══════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap"
+    rel="stylesheet" />
+
+  <!-- ═══════════════ CUSTOM STYLES ═══════════════ -->
+  <style>
+    /* ── Base ── */
+    * {
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0d0b09;
+      color: #e8e0d4;
+    }
+
+    /* ── Scrollbar ── */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #0d0b09;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #ff6b00;
+      border-radius: 3px;
+    }
+
+    /* ── Hero ── */
+    .hero-bg {
+      background-image: url('assets/img/Zona_Hero.png');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .hero-overlay {
+      background: linear-gradient(135deg, rgba(13, 11, 9, 0.97) 0%, rgba(13, 11, 9, 0.80) 50%, rgba(122, 46, 0, 0.55) 100%);
+    }
+
+    /* ── Menu card hover float ── */
+    .menu-card {
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 24px 60px rgba(255, 107, 0, 0.25), 0 8px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    .menu-card:hover .card-img {
+      transform: scale(1.08);
+    }
+
+    .card-img {
+      transition: transform 0.5s ease;
+    }
+
+    /* ── Badge pill ── */
+    .badge-popular {
+      background: linear-gradient(90deg, #ff6b00, #ff8f30);
+      animation: shimmer 2s linear infinite;
+      background-size: 200% auto;
+    }
+
+    /* ── Nav blur ── */
+    .nav-glass {
+      background: rgba(13, 11, 9, 0.75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    /* ── Section divider ── */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 107, 0, 0.4), transparent);
+    }
+
+    /* ── Fire emoji pulse ── */
+    .fire {
+      display: inline-block;
+      animation: float 2s ease-in-out infinite;
+    }
+
+    /* ── Map placeholder ── */
+    .map-placeholder {
+      background: linear-gradient(135deg, #1a1410 0%, #2a1f14 50%, #1a1410 100%);
+      border: 1px dashed rgba(255, 107, 0, 0.3);
+    }
+
+    /* ── Testimonials ── */
+    .stars {
+      color: #ffb830;
+    }
+
+    /* ── Smooth section reveal ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── CTA gradient border ── */
+    .cta-border {
+      position: relative;
+      border: 1px solid transparent;
+      background: linear-gradient(#1a1410, #1a1410) padding-box,
+        linear-gradient(135deg, #ff6b00, #ff8f30, #ff6b00) border-box;
+    }
+
+    /* ── Input focus ── */
+    .form-input:focus {
+      outline: none;
+      border-color: #ff6b00;
+      box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.18);
+    }
+  </style>
+</head>
+
+<body class="dark">
+
+  <!-- ═══════════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════════ -->
+  <header id="navbar"
+    class="nav-glass fixed top-0 left-0 right-0 z-50 border-b border-white/5 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between h-16 lg:h-18" aria-label="Navegação principal">
+
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2.5 group" aria-label="Forno de Pedra – Início">
+          <span class="text-2xl" aria-hidden="true">🍕</span>
+          <span class="font-display text-xl font-bold text-white group-hover:text-brand-400 transition-colors">
+            Forno de<span class="text-brand-500"> Pedra</span>
+          </span>
+        </a>
+
+        <!-- Desktop nav links -->
+        <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-300" role="list">
+          <li><a href="#menu" class="hover:text-brand-400 transition-colors">Menu</a></li>
+          <li><a href="#sobre" class="hover:text-brand-400 transition-colors">Sobre Nós</a></li>
+          <li><a href="#reviews" class="hover:text-brand-400 transition-colors">Avaliações</a></li>
+          <li><a href="#contacto" class="hover:text-brand-400 transition-colors">Contacto</a></li>
+        </ul>
+
+        <!-- CTA button -->
+        <a href="#reserva" id="nav-reserva-btn"
+          class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold bg-brand-500 hover:bg-brand-600 text-white transition-all duration-200 hover:shadow-lg hover:shadow-brand-500/30">
+          Reservar Mesa
+        </a>
+
+        <!-- Mobile hamburger -->
+        <button id="menu-toggle"
+          class="md:hidden p-2 rounded-lg text-stone-300 hover:text-white hover:bg-white/10 transition-colors"
+          aria-label="Abrir menu" aria-expanded="false">
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/5">
+      <ul class="flex flex-col gap-1 px-4 py-4 text-sm font-medium text-stone-300" role="list">
+        <li><a href="#menu" class="block py-2 hover:text-brand-400 transition-colors"
+            onclick="closeMobileMenu()">Menu</a></li>
+        <li><a href="#sobre" class="block py-2 hover:text-brand-400 transition-colors" onclick="closeMobileMenu()">Sobre
+            Nós</a></li>
+        <li><a href="#reviews" class="block py-2 hover:text-brand-400 transition-colors"
+            onclick="closeMobileMenu()">Avaliações</a></li>
+        <li><a href="#contacto" class="block py-2 hover:text-brand-400 transition-colors"
+            onclick="closeMobileMenu()">Contacto</a></li>
+        <li class="pt-2">
+          <a href="#reserva"
+            class="block text-center py-2.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold transition-colors"
+            onclick="closeMobileMenu()">Reservar Mesa</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════════════ -->
+  <section id="home" class="hero-bg relative min-h-screen flex items-center" aria-label="Secção principal">
+    <div class="hero-overlay absolute inset-0"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 lg:py-40">
+      <div class="max-w-3xl">
+
+        <!-- Eyebrow -->
+        <div
+          class="inline-flex items-center gap-2 px-4 py-1.5 mb-6 rounded-full border border-brand-500/40 bg-brand-500/10 text-brand-400 text-xs font-semibold tracking-widest uppercase">
+          <span class="fire">🔥</span> Pizzas Artesanais desde 2010
+        </div>
+
+        <!-- Headline -->
+        <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold text-white leading-tight mb-6">
+          Sabor que<br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-brand-600">
+            vem do fogo
+          </span>
+        </h1>
+
+        <!-- Sub-headline -->
+        <p class="text-lg sm:text-xl text-stone-300 leading-relaxed mb-10 max-w-xl">
+          Massa lenta de 48 horas, ingredientes frescos e o calor único do nosso forno de pedra napolitano. Uma
+          experiência que começa pelo cheiro.
+        </p>
+
+        <!-- CTAs -->
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#menu" id="hero-ver-menu-btn"
+            class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-bold bg-brand-500 hover:bg-brand-400 text-white transition-all duration-200 hover:shadow-xl hover:shadow-brand-500/40 hover:-translate-y-0.5">
+            Ver o Menu
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <a href="#reserva" id="hero-reserva-btn"
+            class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-semibold text-white border border-white/20 hover:border-brand-500/50 hover:bg-white/5 transition-all duration-200">
+            Reservar Mesa
+          </a>
+        </div>
+
+        <!-- Stats row -->
+        <div class="flex flex-wrap gap-8 mt-16 pt-8 border-t border-white/10">
+          <div>
+            <p class="text-3xl font-display font-bold text-white">14+</p>
+            <p class="text-xs text-stone-400 uppercase tracking-wide mt-0.5">Anos de Experiência</p>
+          </div>
+          <div>
+            <p class="text-3xl font-display font-bold text-white">30+</p>
+            <p class="text-xs text-stone-400 uppercase tracking-wide mt-0.5">Pizzas no Menu</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-stone-500"
+      aria-hidden="true">
+      <span class="text-xs uppercase tracking-widest">Scroll</span>
+      <svg class="w-5 h-5 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+     FEATURES STRIP
+═══════════════════════════════════════════════ -->
+  <section class="bg-brand-900/30 border-y border-brand-800/40" aria-label="Destaques">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <ul class="grid grid-cols-2 lg:grid-cols-4 gap-6" role="list">
+        <li class="flex items-center gap-3">
+          <span class="text-2xl" aria-hidden="true">🌾</span>
+          <div>
+            <p class="text-sm font-semibold text-white">Ingredientes Frescos</p>
+            <p class="text-xs text-stone-400">Diariamente selecionados</p>
+          </div>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="text-2xl" aria-hidden="true">🔥</span>
+          <div>
+            <p class="text-sm font-semibold text-white">Forno de Pedra</p>
+            <p class="text-xs text-stone-400">A 450°C de sabor</p>
+          </div>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="text-2xl" aria-hidden="true">⏱️</span>
+          <div>
+            <p class="text-sm font-semibold text-white">Massa de 48h</p>
+            <p class="text-xs text-stone-400">Fermentação lenta natural</p>
+          </div>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="text-2xl" aria-hidden="true">🇮🇹</span>
+          <div>
+            <p class="text-sm font-semibold text-white">Receitas Napolitanas</p>
+            <p class="text-xs text-stone-400">Tradição autêntica</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+     MENU SECTION
+═══════════════════════════════════════════════ -->
+  <section id="menu" class="py-24 lg:py-32" aria-labelledby="menu-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Section header -->
+      <div class="text-center mb-16 reveal">
+        <p class="text-brand-400 text-sm font-semibold uppercase tracking-widest mb-3">As Nossas Especialidades</p>
+        <h2 id="menu-heading" class="font-display text-4xl sm:text-5xl font-bold text-white mb-4">
+          Menu em Destaque
+        </h2>
+        <p class="text-stone-400 max-w-lg mx-auto text-base leading-relaxed">
+          Cada pizza é uma obra de arte. Assadas durante 90 segundos no nosso forno de pedra napolitano.
+        </p>
+      </div>
+
+      <!-- Category tabs -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12 reveal" role="tablist" aria-label="Categorias do menu">
+        <button class="tab-btn active-tab px-5 py-2 rounded-full text-sm font-semibold transition-all duration-200"
+          data-filter="all" role="tab" aria-selected="true">Todas</button>
+        <button class="tab-btn px-5 py-2 rounded-full text-sm font-semibold transition-all duration-200"
+          data-filter="classica" role="tab" aria-selected="false">Clássicas</button>
+        <button class="tab-btn px-5 py-2 rounded-full text-sm font-semibold transition-all duration-200"
+          data-filter="gourmet" role="tab" aria-selected="false">Gourmet</button>
+        <button class="tab-btn px-5 py-2 rounded-full text-sm font-semibold transition-all duration-200"
+          data-filter="vegetariana" role="tab" aria-selected="false">Vegetariana</button>
+      </div>
+
+      <!-- Menu grid -->
+      <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+
+        <!-- Card 1: Margherita -->
+        <article class="menu-card rounded-2xl overflow-hidden bg-stone-900 border border-white/8 cursor-pointer"
+          data-category="classica" aria-label="Pizza Margherita">
+          <div class="relative overflow-hidden h-52">
+            <img src="assets/img/Marguerita.png" alt="Pizza Margherita com tomate São Marzano e mozzarella fresca"
+              class="card-img w-full h-full object-cover" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 to-transparent"></div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-display text-xl font-bold text-white">Margherita</h3>
+              <span class="text-brand-400 font-bold text-lg">€11</span>
+            </div>
+            <p class="text-stone-400 text-sm leading-relaxed mb-4">
+              Tomate San Marzano, mozzarella de búfala fior di latte, folhas de manjericão fresco.
+            </p>
+            <div class="flex items-center gap-2">
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-stone-800 text-stone-400 border border-white/8">Vegetariana</span>
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-stone-800 text-stone-400 border border-white/8">Clássica</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Diavola (popular) -->
+        <article
+          class="menu-card rounded-2xl overflow-hidden bg-stone-900 border border-brand-500/30 cursor-pointer relative"
+          data-category="classica" aria-label="Pizza Diavola">
+          <div class="absolute top-3 right-3 z-10">
+            <span class="badge-popular text-white text-xs font-bold px-3 py-1 rounded-full">🔥 Popular</span>
+          </div>
+          <div class="relative overflow-hidden h-52">
+            <img src="assets/img/Diavola.png" alt="Pizza Diavola com pepperoni picante e malagueta"
+              class="card-img w-full h-full object-cover" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 to-transparent"></div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-display text-xl font-bold text-white">Diavola</h3>
+              <span class="text-brand-400 font-bold text-lg">€13</span>
+            </div>
+            <p class="text-stone-400 text-sm leading-relaxed mb-4">
+              Tomate, mozzarella, salame picante, malagueta calabresa, azeite de alho.
+            </p>
+            <div class="flex items-center gap-2">
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-brand-900/50 text-brand-400 border border-brand-500/30">Picante
+                🌶️</span>
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-stone-800 text-stone-400 border border-white/8">Clássica</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Tartufo -->
+        <article class="menu-card rounded-2xl overflow-hidden bg-stone-900 border border-white/8 cursor-pointer"
+          data-category="gourmet" aria-label="Pizza Tartufo">
+          <div class="relative overflow-hidden h-52">
+            <img src="assets/img/Trufa_Negra.png" alt="Pizza Tartufo com trufa negra e creme de cogumelos"
+              class="card-img w-full h-full object-cover" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 to-transparent"></div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-display text-xl font-bold text-white">Tartufo Nero</h3>
+              <span class="text-brand-400 font-bold text-lg">€18</span>
+            </div>
+            <p class="text-stone-400 text-sm leading-relaxed mb-4">
+              Creme de cogumelos, mozzarella, cheddar envelhecido, trufa negra, rúcula selvagem.
+            </p>
+            <div class="flex items-center gap-2">
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-amber-900/40 text-amber-400 border border-amber-500/30">Gourmet
+                ✨</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Quatro Formaggi -->
+        <article class="menu-card rounded-2xl overflow-hidden bg-stone-900 border border-white/8 cursor-pointer"
+          data-category="classica" aria-label="Pizza Quatro Formaggi">
+          <div class="relative overflow-hidden h-52">
+            <img src="assets/img/Quatro_Queijos.png" alt="Pizza Quatro Formaggi com quatro queijos artesanais"
+              class="card-img w-full h-full object-cover" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 to-transparent"></div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-display text-xl font-bold text-white">Quatro Formaggi</h3>
+              <span class="text-brand-400 font-bold text-lg">€14</span>
+            </div>
+            <p class="text-stone-400 text-sm leading-relaxed mb-4">
+              Mozzarella, gorgonzola, parmesão DOP, ricotta cremosa, mel de rosmaninho.
+            </p>
+            <div class="flex items-center gap-2">
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-stone-800 text-stone-400 border border-white/8">Vegetariana</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: Verde (vegetariana) -->
+        <article class="menu-card rounded-2xl overflow-hidden bg-stone-900 border border-white/8 cursor-pointer"
+          data-category="vegetariana" aria-label="Pizza Verde">
+          <div class="relative overflow-hidden h-52">
+            <img src="assets/img/Vegetariana.png" alt="Pizza Verde com legumes grelhados e pesto de manjericão"
+              class="card-img w-full h-full object-cover" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 to-transparent"></div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-display text-xl font-bold text-white">Pizza Verde</h3>
+              <span class="text-brand-400 font-bold text-lg">€12</span>
+            </div>
+            <p class="text-stone-400 text-sm leading-relaxed mb-4">
+              Pesto de manjericão, mozzarella, abobrinha, pimentos grelhados, azeitonas kalamata, pinhões.
+            </p>
+            <div class="flex items-center gap-2">
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-green-900/40 text-green-400 border border-green-500/30">🌿
+                Vegetariana</span>
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-stone-800 text-stone-400 border border-white/8">Gourmet</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Prosciutto (gourmet) -->
+        <article class="menu-card rounded-2xl overflow-hidden bg-stone-900 border border-white/8 cursor-pointer"
+          data-category="gourmet" aria-label="Pizza Prosciutto e Fichi">
+          <div class="relative overflow-hidden h-52">
+            <img src="assets/img/Presunto.png" alt="Pizza com presunto de parma e figos glaceados"
+              class="card-img w-full h-full object-cover" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 to-transparent"></div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-start justify-between mb-2">
+              <h3 class="font-display text-xl font-bold text-white">Prosciutto e Fichi</h3>
+              <span class="text-brand-400 font-bold text-lg">€17</span>
+            </div>
+            <p class="text-stone-400 text-sm leading-relaxed mb-4">
+              Presunto de Parma 24 meses, figos glaceados, brie, rúcula, reduçāo de balsâmico.
+            </p>
+            <div class="flex items-center gap-2">
+              <span
+                class="text-xs px-2.5 py-1 rounded-full bg-amber-900/40 text-amber-400 border border-amber-500/30">Gourmet
+                ✨</span>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /menu-grid -->
+
+      <!-- View full menu CTA -->
+      <div class="text-center mt-12 reveal">
+        <a href="#reserva" id="menu-reserva-btn"
+          class="inline-flex items-center gap-2 px-8 py-4 rounded-full text-sm font-bold cta-border text-white hover:bg-brand-500/10 transition-all duration-200">
+          Ver Menu Completo + Reservar
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider max-w-7xl mx-auto px-4"></div>
+
+
+  <!-- ═══════════════════════════════════════════════
+     SOBRE NÓS
+═══════════════════════════════════════════════ -->
+  <section id="sobre" class="py-24 lg:py-32" aria-labelledby="sobre-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+        <!-- Image collage -->
+        <div class="relative reveal order-2 lg:order-1">
+          <div class="grid grid-cols-2 gap-4">
+            <img src="assets/img/forno_lenha.png" alt="O nosso forno de pedra napolitano"
+              class="rounded-2xl object-cover h-56 w-full" loading="lazy" />
+            <img src="assets/img/Pizzaiolo.png" alt="O Mestre Pizzaiolo a trabalhar a massa"
+              class="rounded-2xl object-cover h-56 w-full mt-8" loading="lazy" />
+            <img src="assets/img/ingredientes_frescos.png" alt="Ingredientes frescos selecionados diariamente"
+              class="rounded-2xl object-cover h-44 w-full" loading="lazy" />
+            <img src="assets/img/Interior_pizzaria.png" alt="Interior acolhedor do restaurante Forno de Pedra"
+              class="rounded-2xl object-cover h-44 w-full" loading="lazy" />
+          </div>
+          <!-- Floating badge -->
+          <div class="absolute -bottom-4 -right-4 bg-brand-500 rounded-2xl p-4 shadow-2xl shadow-brand-500/30">
+            <p class="text-2xl font-display font-bold text-white leading-none">14</p>
+            <p class="text-xs text-white/80 font-medium mt-0.5">Anos de Paixão</p>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="reveal order-1 lg:order-2">
+          <p class="text-brand-400 text-sm font-semibold uppercase tracking-widest mb-4">A Nossa História</p>
+          <h2 id="sobre-heading" class="font-display text-4xl sm:text-5xl font-bold text-white mb-6 leading-tight">
+            Feito com amor,<br />assado com fogo
+          </h2>
+          <p class="text-stone-300 leading-relaxed mb-5">
+            Em 2010, Marco Ferrante trouxe de Nápoles não apenas uma receita, mas uma filosofia: respeitar o tempo,
+            honrar os ingredientes e deixar o fogo fazer o resto.
+          </p>
+          <p class="text-stone-400 leading-relaxed mb-8">
+            O nosso forno de pedra napolitano, construído artesanalmente em Itália, atinge os 450°C para assar cada
+            pizza em 90 segundos — processo que preserva toda a frescura da massa de fermentação lenta e intensifica os
+            sabores.
+          </p>
+
+          <!-- Checkmarks -->
+          <ul class="space-y-3 mb-10" role="list">
+            <li class="flex items-center gap-3 text-sm text-stone-300">
+              <span
+                class="flex-shrink-0 w-5 h-5 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 text-xs">✓</span>
+              Farinha Tipo 00 importada de Nápoles
+            </li>
+            <li class="flex items-center gap-3 text-sm text-stone-300">
+              <span
+                class="flex-shrink-0 w-5 h-5 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 text-xs">✓</span>
+              Tomate San Marzano DOP
+            </li>
+            <li class="flex items-center gap-3 text-sm text-stone-300">
+              <span
+                class="flex-shrink-0 w-5 h-5 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 text-xs">✓</span>
+              Mozzarella de Búfala Campana DOP
+            </li>
+            <li class="flex items-center gap-3 text-sm text-stone-300">
+              <span
+                class="flex-shrink-0 w-5 h-5 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 text-xs">✓</span>
+              Fermentação natural de 48 horas
+            </li>
+          </ul>
+
+          <a href="#menu"
+            class="inline-flex items-center gap-2 text-brand-400 font-semibold hover:text-brand-300 transition-colors text-sm">
+            Explorar o nosso menu
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider max-w-7xl mx-auto px-4"></div>
+
+
+  <!-- ═══════════════════════════════════════════════
+     REVIEWS / TESTIMONIALS
+═══════════════════════════════════════════════ -->
+  <section id="reviews" class="py-24 lg:py-32 bg-stone-950/60" aria-labelledby="reviews-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16 reveal">
+        <p class="text-brand-400 text-sm font-semibold uppercase tracking-widest mb-3">O que dizem os clientes</p>
+        <h2 id="reviews-heading" class="font-display text-4xl sm:text-5xl font-bold text-white mb-4">Avaliações Reais
+        </h2>
+
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Review 1 -->
+        <blockquote
+          class="reveal bg-stone-900 rounded-2xl p-6 border border-white/8 hover:border-brand-500/30 transition-colors">
+          <div class="stars text-sm mb-3">★★★★★</div>
+          <p class="text-stone-300 text-sm leading-relaxed mb-5">
+            "A melhor pizza que comi fora de Itália. A massa é perfeita — crocante por fora, macia por dentro. A Diavola
+            é absolutamente viciante!"
+          </p>
+          <footer class="flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 font-bold text-sm">
+              AC</div>
+            <div>
+              <p class="text-white text-sm font-semibold">Ana Carvalho</p>
+              <p class="text-stone-500 text-xs">Lisboa · há 2 semanas</p>
+            </div>
+          </footer>
+        </blockquote>
+
+        <!-- Review 2 (highlighted) -->
+        <blockquote class="reveal bg-brand-900/20 rounded-2xl p-6 border border-brand-500/30">
+          <div class="stars text-sm mb-3">★★★★★</div>
+          <p class="text-stone-300 text-sm leading-relaxed mb-5">
+            "Vim numa sexta-feira e o restaurante estava completamente cheio — com razão! O ambiente é incrível, o staff
+            adorável e a pizza Tartufo Nero é de outro mundo."
+          </p>
+          <footer class="flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-full bg-brand-500 flex items-center justify-center text-white font-bold text-sm">JF
+            </div>
+            <div>
+              <p class="text-white text-sm font-semibold">João Fonseca</p>
+              <p class="text-stone-500 text-xs">Cascais · há 1 mês</p>
+            </div>
+          </footer>
+        </blockquote>
+
+        <!-- Review 3 -->
+        <blockquote
+          class="reveal bg-stone-900 rounded-2xl p-6 border border-white/8 hover:border-brand-500/30 transition-colors">
+          <div class="stars text-sm mb-3">★★★★★</div>
+          <p class="text-stone-300 text-sm leading-relaxed mb-5">
+            "Fui com a família toda e todos ficámos satisfeitos. A opção vegetariana (Pizza Verde) superou todas
+            expectativas. Já voltámos 3 vezes!"
+          </p>
+          <footer class="flex items-center gap-3">
+            <div
+              class="w-9 h-9 rounded-full bg-brand-500/20 flex items-center justify-center text-brand-400 font-bold text-sm">
+              MS</div>
+            <div>
+              <p class="text-white text-sm font-semibold">Marta Santos</p>
+              <p class="text-stone-500 text-xs">Sintra · há 3 semanas</p>
+            </div>
+          </footer>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider max-w-7xl mx-auto px-4"></div>
+
+
+  <!-- ═══════════════════════════════════════════════
+     RESERVA / CTA SECTION
+═══════════════════════════════════════════════ -->
+  <section id="reserva" class="py-24 lg:py-32" aria-labelledby="reserva-heading">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="cta-border rounded-3xl p-8 sm:p-12 text-center reveal bg-gradient-to-br from-stone-900 to-stone-950">
+        <span class="text-4xl mb-4 block" aria-hidden="true">🍕</span>
+        <h2 id="reserva-heading" class="font-display text-3xl sm:text-4xl font-bold text-white mb-4">
+          Reserve a sua mesa
+        </h2>
+        <p class="text-stone-400 mb-8 max-w-md mx-auto">
+          Garanta o seu lugar e venha viver uma experiência gastronómica única. Aceitamos grupos até 20 pessoas.
+        </p>
+
+        <form id="form-reserva" class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left mb-6" novalidate>
+          <div>
+            <label for="nome"
+              class="block text-xs text-stone-400 font-medium mb-1.5 uppercase tracking-wide">Nome</label>
+            <input id="nome" type="text" name="nome" autocomplete="name" placeholder="O seu nome" required
+              class="form-input w-full bg-stone-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm placeholder-stone-600 transition-all" />
+          </div>
+          <div>
+            <label for="telefone"
+              class="block text-xs text-stone-400 font-medium mb-1.5 uppercase tracking-wide">Telefone</label>
+            <input id="telefone" type="tel" name="telefone" autocomplete="tel" placeholder="+351 9XX XXX XXX" required
+              class="form-input w-full bg-stone-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm placeholder-stone-600 transition-all" />
+          </div>
+          <div>
+            <label for="data"
+              class="block text-xs text-stone-400 font-medium mb-1.5 uppercase tracking-wide">Data</label>
+            <input id="data" type="date" name="data" required
+              class="form-input w-full bg-stone-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm placeholder-stone-600 transition-all" />
+          </div>
+          <div>
+            <label for="hora"
+              class="block text-xs text-stone-400 font-medium mb-1.5 uppercase tracking-wide">Hora</label>
+            <select id="hora" name="hora" required
+              class="form-input w-full bg-stone-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm transition-all appearance-none">
+              <option value="">Selecionar...</option>
+              <optgroup label="Almoço">
+                <option value="12:00">12:00</option>
+                <option value="12:30">12:30</option>
+                <option value="13:00">13:00</option>
+                <option value="13:30">13:30</option>
+                <option value="14:00">14:00</option>
+                <option value="14:30">14:30</option>
+              </optgroup>
+              <optgroup label="Jantar">
+                <option value="19:00">19:00</option>
+                <option value="19:30">19:30</option>
+                <option value="20:00">20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+                <option value="21:30">21:30</option>
+                <option value="22:00">22:00</option>
+                <option value="22:30">22:30</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="pessoas" class="block text-xs text-stone-400 font-medium mb-1.5 uppercase tracking-wide">Nº de
+              Pessoas</label>
+            <select id="pessoas" name="pessoas" required
+              class="form-input w-full bg-stone-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm transition-all appearance-none">
+              <option value="">Selecionar...</option>
+              <option value="1">1 pessoa</option>
+              <option value="2">2 pessoas</option>
+              <option value="3-4">3–4 pessoas</option>
+              <option value="5-8">5–8 pessoas</option>
+              <option value="9+">9+ pessoas</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="mensagem" class="block text-xs text-stone-400 font-medium mb-1.5 uppercase tracking-wide">Notas
+              / Alergias</label>
+            <textarea id="mensagem" name="mensagem" rows="3" placeholder="Alergias alimentares, ocasião especial, etc."
+              class="form-input w-full bg-stone-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm placeholder-stone-600 transition-all resize-none"></textarea>
+          </div>
+          <div class="sm:col-span-2">
+            <button type="submit" id="form-submit-btn"
+              class="w-full py-4 rounded-xl bg-brand-500 hover:bg-brand-400 text-white font-bold text-base transition-all duration-200 hover:shadow-lg hover:shadow-brand-500/30 hover:-translate-y-0.5">
+              Confirmar Reserva
+            </button>
+          </div>
+        </form>
+
+        <p id="form-success"
+          class="hidden text-green-400 font-semibold text-sm bg-green-900/20 border border-green-500/30 rounded-xl px-4 py-3">
+          ✓ Reserva recebida! Entraremos em contacto em breve para confirmar.
+        </p>
+
+        <p class="text-xs text-stone-600">Ou ligue-nos: <a href="tel:+351912345678"
+            class="text-brand-400 hover:text-brand-300 transition-colors">+351 912 345 678</a></p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider max-w-7xl mx-auto px-4"></div>
+
+
+  <!-- ═══════════════════════════════════════════════
+     CONTACTO & LOCALIZAÇÃO
+═══════════════════════════════════════════════ -->
+  <section id="contacto" class="py-24 lg:py-32" aria-labelledby="contacto-heading">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16 reveal">
+        <p class="text-brand-400 text-sm font-semibold uppercase tracking-widest mb-3">Onde Estamos</p>
+        <h2 id="contacto-heading" class="font-display text-4xl sm:text-5xl font-bold text-white">
+          Contacto & Localização
+        </h2>
+      </div>
+
+      <div class="max-w-2xl mx-auto grid grid-cols-1 gap-6">
+
+        <!-- Map -->
+        <div class="reveal h-80 min-h-72" aria-label="Localização no mapa">
+          <div class="rounded-2xl overflow-hidden h-80 lg:h-full min-h-72 relative">
+            <iframe
+              src="https://maps.google.com/maps?q=Rua%20das%20Oliveiras,%2042,%20Lisboa&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Localização Forno de Pedra">
+            </iframe>
+            <!-- Corner decorations -->
+            <div
+              class="absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-brand-500/40 rounded-tl-md pointer-events-none"
+              aria-hidden="true"></div>
+            <div
+              class="absolute top-3 right-3 w-5 h-5 border-t-2 border-r-2 border-brand-500/40 rounded-tr-md pointer-events-none"
+              aria-hidden="true"></div>
+            <div
+              class="absolute bottom-3 left-3 w-5 h-5 border-b-2 border-l-2 border-brand-500/40 rounded-bl-md pointer-events-none"
+              aria-hidden="true"></div>
+            <div
+              class="absolute bottom-3 right-3 w-5 h-5 border-b-2 border-r-2 border-brand-500/40 rounded-br-md pointer-events-none"
+              aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <!-- Info panels -->
+        <div class="flex flex-col gap-6 reveal">
+
+          <!-- Horário -->
+          <div class="bg-stone-900 rounded-2xl p-6 border border-white/8">
+            <h3 class="text-white font-semibold text-base mb-4 flex items-center gap-2">
+              <span aria-hidden="true">🕒</span> Horário de Funcionamento
+            </h3>
+            <ul class="space-y-2.5 text-sm" role="list">
+              <li class="flex justify-between text-stone-400">
+                <span class="font-medium text-stone-300">Segunda</span>
+                <span class="text-red-400 font-medium">Encerrado</span>
+              </li>
+              <li class="flex justify-between text-stone-400">
+                <span class="font-medium text-stone-300">Terça – Sexta</span>
+                <span>12:00–15:00 / 19:00–23:00</span>
+              </li>
+              <li class="flex justify-between text-stone-400">
+                <span class="font-medium text-stone-300">Sábado</span>
+                <span>12:00–15:30 / 19:00–23:30</span>
+              </li>
+              <li class="flex justify-between text-stone-400">
+                <span class="font-medium text-stone-300">Domingo</span>
+                <span>12:00–15:30 / 19:00–22:30</span>
+              </li>
+            </ul>
+            <div class="mt-4 pt-4 border-t border-white/8 flex items-center gap-2">
+              <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse" aria-hidden="true"></span>
+              <span class="text-xs text-green-400 font-medium">Aberto agora</span>
+            </div>
+          </div>
+
+          <!-- Contactos -->
+          <div class="bg-stone-900 rounded-2xl p-6 border border-white/8">
+            <h3 class="text-white font-semibold text-base mb-4 flex items-center gap-2">
+              <span aria-hidden="true">📞</span> Contactos
+            </h3>
+            <ul class="space-y-3 text-sm" role="list">
+              <li class="flex items-center gap-3 text-stone-400">
+                <span class="text-brand-400" aria-hidden="true">📱</span>
+                <a href="tel:+351912345678" class="hover:text-brand-400 transition-colors">+351 912 345 678</a>
+              </li>
+              <li class="flex items-center gap-3 text-stone-400">
+                <span class="text-brand-400" aria-hidden="true">✉️</span>
+                <a href="mailto:reservas@fornodepedra.pt"
+                  class="hover:text-brand-400 transition-colors">reservas@fornodepedra.pt</a>
+              </li>
+              <li class="flex items-center gap-3 text-stone-400">
+                <span class="text-brand-400" aria-hidden="true">📍</span>
+                <span>Rua das Oliveiras, 42<br />1200-123 Lisboa, Portugal</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social -->
+          <div class="bg-stone-900 rounded-2xl p-6 border border-white/8">
+            <h3 class="text-white font-semibold text-base mb-4">Siga-nos</h3>
+            <div class="flex gap-3">
+              <a href="#" id="social-instagram" aria-label="Instagram do Forno de Pedra"
+                class="w-10 h-10 rounded-xl bg-stone-800 hover:bg-brand-500/20 border border-white/8 hover:border-brand-500/40 flex items-center justify-center text-stone-400 hover:text-brand-400 transition-all text-sm">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                    clip-rule="evenodd" />
+                </svg>
+              </a>
+              <a href="#" id="social-facebook" aria-label="Facebook do Forno de Pedra"
+                class="w-10 h-10 rounded-xl bg-stone-800 hover:bg-brand-500/20 border border-white/8 hover:border-brand-500/40 flex items-center justify-center text-stone-400 hover:text-brand-400 transition-all text-sm">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd"
+                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                    clip-rule="evenodd" />
+                </svg>
+              </a>
+              <a href="#" id="social-tripadvisor" aria-label="TripAdvisor do Forno de Pedra"
+                class="w-10 h-10 rounded-xl bg-stone-800 hover:bg-brand-500/20 border border-white/8 hover:border-brand-500/40 flex items-center justify-center text-stone-400 hover:text-brand-400 transition-all text-sm">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M23.957 12.381c0-1.666-.35-3.321-1.042-4.86a12.87 12.87 0 00-2.88-3.95c-.244-.225-.494-.442-.751-.65-.133-.109-.267-.215-.402-.317-.4-.306-.816-.588-1.24-.847A11.75 11.75 0 0014.28 1H9.721c-1.18 0-2.338.271-3.363.757a12.193 12.193 0 00-4.041 3.164C1.046 6.305.105 8.358 0 10.596v2.215h2.155v-.748c.038-2.617 1.343-4.992 3.513-6.425C7.265 4.582 9.043 4.095 10.87 4.14h2.261c2.196.064 4.316.892 5.965 2.316C21.411 8.442 22.56 10.96 22.427 13.6h-2.164a2.957 2.957 0 00-2.956-2.955c-1.633 0-2.956 1.323-2.956 2.955 0 1.631 1.323 2.954 2.956 2.954a2.956 2.956 0 002.956-2.954h2.245c-.015.659-.115 1.312-.296 1.947-.638 2.218-2.124 4.084-4.148 5.215-2.024 1.13-4.417 1.344-6.602.593A8.487 8.487 0 015.115 16h3.407a2.957 2.957 0 002.956-2.955c0-1.632-1.323-2.955-2.956-2.955-1.632 0-2.955 1.323-2.955 2.955 0 1.631 1.323 2.954 2.955 2.954h-3.411A9.873 9.873 0 008.318 20.6c2.562 1.49 5.753 1.621 8.435.342 2.684-1.282 4.544-3.834 4.908-6.735a9.7 9.7 0 00.296-2.226v-.6zM7.227 13.599a.837.837 0 111.674 0 .837.837 0 01-1.674 0zm7.137 0a.837.837 0 111.673 0 .837.837 0 01-1.673 0z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+        </div><!-- /info panels -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+  <footer class="border-t border-white/8 bg-stone-950" aria-label="Rodapé">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+
+        <!-- Brand -->
+        <div class="flex items-center gap-2.5">
+          <span class="text-xl" aria-hidden="true">🍕</span>
+          <span class="font-display text-lg font-bold text-white">Forno de <span
+              class="text-brand-500">Pedra</span></span>
+        </div>
+
+        <p class="text-xs text-stone-600 text-center">© 2026 Forno de Pedra · Todos os direitos reservados · Rua das
+          Oliveiras, 42, Lisboa</p>
+
+        <!-- Footer nav -->
+        <nav aria-label="Navegação do rodapé">
+          <ul class="flex items-center gap-6 text-xs text-stone-500" role="list">
+            <li><a href="#menu" class="hover:text-stone-300 transition-colors">Menu</a></li>
+            <li><a href="#reserva" class="hover:text-stone-300 transition-colors">Reservas</a></li>
+            <li><a href="#contacto" class="hover:text-stone-300 transition-colors">Contacto</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════ -->
+  <script>
+    /* ── 1. Tab styles (active / inactive) ── */
+    function setActiveTab(btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('active-tab', 'bg-brand-500', 'text-white', 'shadow-lg');
+        b.classList.add('text-stone-400', 'hover:text-white', 'bg-stone-900/50', 'border', 'border-white/8');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active-tab', 'bg-brand-500', 'text-white', 'shadow-lg');
+      btn.classList.remove('text-stone-400', 'hover:text-white', 'bg-stone-900/50', 'border', 'border-white/8');
+      btn.setAttribute('aria-selected', 'true');
+    }
+
+    /* ── 2. Menu filter ── */
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        setActiveTab(btn);
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('#menu-grid article').forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Init first tab styling
+    const firstTab = document.querySelector('.tab-btn[data-filter="all"]');
+    if (firstTab) setActiveTab(firstTab);
+
+    /* ── 3. Mobile menu toggle ── */
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !isOpen);
+      iconClose.classList.toggle('hidden', isOpen);
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+
+    /* ── 4. Scroll reveal ── */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    /* ── 5. Navbar scroll effect ── */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.style.borderBottomColor = window.scrollY > 50 ? 'rgba(255,107,0,0.15)' : 'rgba(255,255,255,0.05)';
+    });
+
+    /* ── 6. Reservation form mock submit ── */
+    const form = document.getElementById('form-reserva');
+    const success = document.getElementById('form-success');
+    const submitBtn = document.getElementById('form-submit-btn');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'A enviar...';
+
+      setTimeout(() => {
+        form.classList.add('hidden');
+        success.classList.remove('hidden');
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Confirmar Reserva';
+      }, 1200);
+    });
+
+    /* ── 7. "Open now" dynamic status ── */
+    (function updateOpenStatus() {
+      const now = new Date();
+      const day = now.getDay(); // 0=Sun, 1=Mon, 6=Sat
+      const hour = now.getHours();
+      const min = now.getMinutes();
+      const timeVal = hour * 60 + min;
+
+      const indicator = document.querySelector('.animate-pulse');
+      const statusTxt = indicator?.nextElementSibling;
+      if (!indicator || !statusTxt) return;
+
+      // Monday = closed
+      if (day === 1) {
+        indicator.classList.remove('bg-green-400');
+        indicator.classList.add('bg-red-500');
+        statusTxt.textContent = 'Encerrado hoje (Segunda)';
+        statusTxt.classList.remove('text-green-400');
+        statusTxt.classList.add('text-red-400');
+        return;
+      }
+
+      // Lunch: 12:00–15:00 (or 15:30 on Sat/Sun)
+      const lunchEnd = (day === 0 || day === 6) ? 15 * 60 + 30 : 15 * 60;
+      // Dinner: 19:00–23:00 (or 23:30 on Sat, 22:30 on Sun)
+      const dinnerEnd = day === 6 ? 23 * 60 + 30 : day === 0 ? 22 * 60 + 30 : 23 * 60;
+
+      const isOpen = (timeVal >= 12 * 60 && timeVal < lunchEnd) ||
+        (timeVal >= 19 * 60 && timeVal < dinnerEnd);
+
+      if (!isOpen) {
+        indicator.classList.remove('bg-green-400');
+        indicator.classList.add('bg-yellow-400');
+        indicator.classList.remove('animate-pulse');
+        statusTxt.textContent = 'Encerrado agora';
+        statusTxt.classList.remove('text-green-400');
+        statusTxt.classList.add('text-yellow-400');
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
